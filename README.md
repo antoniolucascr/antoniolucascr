@@ -1,15 +1,15 @@
 
 # Hi there, I'm Antônio Roldão 👋
 
-### Informatics Engineering Student | Software Development & Technology
+### Informatics Engineering Student 
 
 ## 👨‍💻 About Me
 
 I'm an Informatics Engineering student at the University of Coimbra, passionate about technology, software development and solving complex problems.
 
 - 🎓 Studying Informatics Engineering at the University of Coimbra, Portugal.
-- 💻 Interested in Software Engineering and Artificial Intelligence.
-- 🧠 Exploring Algorithms and Data Structures.
+- 💻 Interested in Software Engineering, Artificial Intelligence and Cybersecurity.
+- 🧠 Exploring Quantum Computing.
 - 🎮 Interested in Game Development.
 - 📚 Always learning new technologies.
 
